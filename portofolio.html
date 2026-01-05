@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Portofolio</title>
+  <style>
+    * {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #1E1E1E;
+      color: whitesmoke;
+    }
+
+    .navbar {
+      background-color: #282828;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      display: flex;
+      padding: 32px;
+      gap: 20px 48px;
+      font-size: 14px;
+    }
+
+    .navbar-item {
+      letter-spacing: 1px;
+      cursor: pointer;
+    }
+
+    .navbar-item:hover {
+      color: #63b3ed;
+    }
+
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .main {
+      display: flex;
+      min-height: 70vh;
+      max-width: 1024px;
+      margin: 32px 0;
+    }
+
+    .about {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .about h1 {
+      margin-bottom: 20px;
+      letter-spacing: 4px;
+      color: #fa7e26;
+      font-size: 40px;
+      font-weight: 700;
+    }
+
+    .about h1 span {
+      color: #63b3ed;
+    }
+
+    .about h2 {
+      text-decoration: underline;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .about p {
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      gap: 10px;
+    }
+
+    .btn {
+      background-color: #fa7e26;
+      padding: 8px 20px;
+      color: white;
+      border-radius: 24px;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background-color: #ff9d56;
+    }
+
+    .image {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-container {
+      width: 350px;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 50%;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (max-width: 1024px) {
+      .main {
+        width: 100%;
+        flex-direction: column-reverse;
+        margin: 50px 0;
+        padding: 0 32px;
+      }
+
+      .about{
+        width: 100%;
+        align-items: center;
+        text-align: center;
+      }
+
+      .image{
+        width: 100%;
+        margin-bottom: 48px;
+      }
+
+      .button-group {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+    <div class="navbar">
+      <p class="navbar-item">HOME</p>
+      <p class="navbar-item">RESUME</p>
+      <p class="navbar-item">PORTOFOLIO</p>
+      <p class="navbar-item">CONTACT</p>
+    </div>
+
+  <div class="wrapper">
+    <div class="main">
+      <div class="about">
+          <h1>JINU <span>SAJA BOYS</span></h1>
+          <h2>About Me</h2>
+          <p>
+            Once known as the leader of Saja Boys, I was shaped by a world where excellence was expected, not requested. That same standard now defines my work beyond the stage. I’ve traded spotlights for screen lights, channeling discipline, precision, and obsession with quality into crafting applications that are both powerful and refined. Different medium, same pursuit of perfection.
+          </p>
+
+        <div class="button-group">
+          <button class="btn">DOWNLOAD CV</button>
+          <button class="btn">DOWNLOAD PORTO</button>
+        </div>
+      </div>
+
+      <div class="image">
+        <div class="image-container">
+          <img src="./assets/jinu.png" alt="Profile Image">
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
